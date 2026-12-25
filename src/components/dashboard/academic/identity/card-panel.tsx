@@ -243,7 +243,7 @@ export function IdentityCardPanel({
                 <div
                   role="dialog"
                   aria-label="Pengaturan cetak kartu"
-                  className="absolute right-0 z-50 mt-2 w-[290px] overflow-hidden rounded-2xl border border-white/10 bg-[#141417]/95 p-2.5 shadow-[0_20px_50px_rgba(0,0,0,0.55)] backdrop-blur-xl"
+                  className="absolute right-0 z-50 mt-2 w-72.5 overflow-hidden rounded-2xl border border-white/10 bg-[#141417]/95 p-2.5 shadow-[0_20px_50px_rgba(0,0,0,0.55)] backdrop-blur-xl"
                 >
                   {/* ==============================================
                       POPOVER HEADER
@@ -339,7 +339,7 @@ export function IdentityCardPanel({
 
                   <div className="my-2.5 border-t border-white/5" />
 
-                  <div className="rounded-xl border border-white/5 bg-white/[0.025] px-3 py-2.5">
+                  <div className="rounded-xl border border-white/5 bg-white/2.5 px-3 py-2.5">
                     <div className="flex items-center justify-between gap-3">
                       <span className="text-[10px] text-neutral-500">
                         Format

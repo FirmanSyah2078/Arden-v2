@@ -1,13 +1,10 @@
 "use client"
 
 import * as React from "react"
-import Link from "next/link"
 import {
   LogOut,
   ChevronUp,
   ChevronDown,
-  UserCircle, 
-  LifeBuoy,   
   Settings,   
   Sparkles,   
   Sun,        

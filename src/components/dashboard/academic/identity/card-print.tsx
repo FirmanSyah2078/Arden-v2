@@ -416,13 +416,13 @@ function PrintCardBack({
           {/* QR */}
 
           <div className="relative shrink-0 rounded-[2mm] border border-orange-500/30 bg-[#1c1d22] p-[2mm]">
-            <span className="pointer-events-none absolute -top-px -left-px h-[4mm] w-[4mm] border-t-[1px] border-l-[1px] border-orange-500/80" />
+            <span className="pointer-events-none absolute -top-px -left-px h-[4mm] w-[4mm] border-t border-l border-orange-500/80" />
 
-            <span className="pointer-events-none absolute -top-px -right-px h-[4mm] w-[4mm] border-t-[1px] border-r-[1px] border-orange-500/80" />
+            <span className="pointer-events-none absolute -top-px -right-px h-[4mm] w-[4mm] border-t border-r border-orange-500/80" />
 
-            <span className="pointer-events-none absolute -bottom-px -left-px h-[4mm] w-[4mm] border-b-[1px] border-l-[1px] border-orange-500/80" />
+            <span className="pointer-events-none absolute -bottom-px -left-px h-[4mm] w-[4mm] border-b border-l border-orange-500/80" />
 
-            <span className="pointer-events-none absolute -right-px -bottom-px h-[4mm] w-[4mm] border-r-[1px] border-b-[1px] border-orange-500/80" />
+            <span className="pointer-events-none absolute -right-px -bottom-px h-[4mm] w-[4mm] border-r border-b border-orange-500/80" />
 
             <img
               src={qrSrc}
